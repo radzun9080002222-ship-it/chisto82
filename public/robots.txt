@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chisto82.ru/sitemap.xml

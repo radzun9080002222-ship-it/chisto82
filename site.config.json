@@ -1,0 +1,26 @@
+{
+  "city": "Севастополь",
+  "cityForms": {
+    "name": "Севастополь",
+    "prepositional": "Севастополе",
+    "genitive": "Севастополя"
+  },
+  "region": "Севастополь",
+  "domain": "chisto82.ru",
+  "pricingGroup": "ordinary",
+  "rates": [
+    150,
+    230,
+    370,
+    450,
+    280,
+    410,
+    500
+  ],
+  "minimumVisit": 6000,
+  "metrikaId": 114886658,
+  "webmasterVerification": "b55ff38f09a414a0",
+  "heroPath": "images/hero-chisto82.webp",
+  "ogPath": "images/og-chisto82.jpg",
+  "heroLandmark": "Графскую пристань"
+}

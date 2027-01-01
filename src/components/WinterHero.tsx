@@ -42,8 +42,8 @@ export default function WinterHero() {
         </div>
         <div className="snow-picture">
           <img className="snow-room" alt="Зимняя гостиная, за окном — Севастополь: Графская пристань. Иллюстрация"
-            src="/images/newyear-living-room-1120.webp" width="1120" height="1344" fetchPriority="high"
-            srcSet="/images/newyear-living-room-560.webp 560w, /images/newyear-living-room-840.webp 840w, /images/newyear-living-room-1120.webp 1120w"
+            src="/images/winter-sevastopol-1120.webp" width="1120" height="1344" fetchPriority="high"
+            srcSet="/images/winter-sevastopol-560.webp 560w, /images/winter-sevastopol-840.webp 840w, /images/winter-sevastopol-1120.webp 1120w"
             sizes="(min-width: 1540px) 700px, (min-width: 900px) 46vw, (min-width: 680px) 640px, calc(100vw - 40px)" />
           <MonthlyCleaningBadge />
         </div>
